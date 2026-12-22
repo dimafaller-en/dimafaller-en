@@ -28,9 +28,9 @@
 #### Свежее в блоге
 
 <!-- BLOG-POST-LIST:START -->
-- [ИИшница](https://dimafaller.ru/blog/posts/iishnitsa) · <sub>17.12.2026</sub>
-- [Ритм](https://dimafaller.ru/blog/posts/ritm) · <sub>04.12.2026</sub>
-- [Производственные процессы](https://dimafaller.ru/blog/posts/proizvodstvennye-protsessy) · <sub>02.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- [Пишу голосом — замеры разных сборок GigaAM v4 RNN-T](https://dimafaller.ru/blog/posts/pishu-golosom-zamery-raznykh-sborok-gigaam-v4-rnn-t) · <sub>22.12.2026</sub>
+- [Пишу голосом](https://dimafaller.ru/blog/posts/yokey-voice) · <sub>21.12.2026</sub>
+- [ИИшница](https://dimafaller.ru/blog/posts/iishnitsa) · <sub>17.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <details>
 <summary><b>English</b></summary>
