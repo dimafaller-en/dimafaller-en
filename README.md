@@ -12,18 +12,20 @@
 
 #### Сейчас
 
-- учу CRM присылать уведомления на телефон
-- переделываю блог: новая главная, избранное, поиск
-- приучаю домашний сервер обновляться самому
+- офлайн-диктовка на GigaAM и голосовая правка в клавиатуре [Yokey](https://github.com/dimafaller-en/yokey)
+- проверка русского текста [Reedach](https://github.com/dimafaller-en/reedach) (виджет, сервер и плагин для WordPress)
+- локальный прокси для ИИ [Hop](https://github.com/dimafaller-en/hop) под Windows и Linux
+- настольная RSS-читалка «Лента» на Rust (Dioxus Native + Blitz)
 
-<sub>обновлено в октябре 2026</sub>
+<sub>обновлено в декабре 2026</sub>
 
 #### Что уже сделал
 
-- **CRM для своей компании**: заявки, замеры и монтаж в одном месте
-- **Домашний сервер**: свои сервисы в Docker, мониторинг и бэкапы
+- **CRM для своей компании**: заявки, замеры, расчёт конструкций и монтаж в одном месте
+- **Домашний сервер**: свои сервисы в Docker, мониторинг, бэкапы и почта
+- **Свой движок для блога** на [dimafaller.ru](https://dimafaller.ru/blog)
 - **[claude-code-usage-bar](https://github.com/dimafaller-en/claude-code-usage-bar)**: мод для Claude Code, который показывает лимиты подписки, контекст и стоимость сессии
-- **Приложение для тренировок** (PWA) для себя
+- **Приложение для тренировок** ([sport.dimafaller.ru](https://sport.dimafaller.ru)) для себя
 
 #### Свежее в блоге
 
@@ -43,15 +45,16 @@ I build glass structures at WG Group and write code on the side: for work, for m
 
 **Right now**
 
-- teaching our CRM to send push notifications to phones
-- rebuilding my blog: new home page, favourites, search
-- getting my home server to update itself
+- offline GigaAM voice dictation and spoken editing in my Android keyboard [Yokey](https://github.com/dimafaller-en/yokey)
+- [Reedach](https://github.com/dimafaller-en/reedach), a Russian text and style checker (widget, Docker server, WordPress plugin)
+- [Hop](https://github.com/dimafaller-en/hop), a local proxy for AI tools on Windows and Linux
+- Lenta, a desktop RSS reader in Rust (Dioxus Native + Blitz)
 
 **Things I've built**
 
-- **A CRM for my company**: requests, site measurements and installation in one place
-- **A home server**: self-hosted services in Docker, monitoring and backups
-- **My own blog engine** for dimafaller.ru
+- **A CRM for my company**: requests, site measurements, engineering calculations and installation in one place
+- **A home server**: self-hosted services in Docker, monitoring, backups and mail
+- **My own blog engine** for [dimafaller.ru](https://dimafaller.ru/blog)
 - **[claude-code-usage-bar](https://github.com/dimafaller-en/claude-code-usage-bar)**: a Claude Code mod that shows plan limits, context and session cost
 - **A workout app** (PWA) for myself
 
